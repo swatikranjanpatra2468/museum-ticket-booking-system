@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "E:/New folder/JAVA PROGRAMMING"
+		},
+		{
+			"path": "E:/New folder/java program"
+		},
+		{
+			"path": "E:/New folder/PYTHON PRACTICE"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "museum-chatbot2"
+	}
+}
